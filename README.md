@@ -1,3 +1,5 @@
+Proposed execution layer for the [Verifiable Obligations Framework](https://github.com/jan-mcsweeney/governance-lifecycle-architecture).
+
 # Governance Lifecycle — Execution and Assurance
 
 **Status: Concept / Proposed Architecture.** This repository is a statement of architectural direction, not working software. Nothing here is implemented. It describes what an executable layer over the existing governance models would do, and why the existing work already implies it.
